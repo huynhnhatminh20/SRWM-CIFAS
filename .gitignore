@@ -1,0 +1,13 @@
+# Excluded local notes, prompts, and API keys
+prompt.md
+session.md
+wandbapi.md
+
+# Excluded Modal script
+scripts/modal_pilot.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
